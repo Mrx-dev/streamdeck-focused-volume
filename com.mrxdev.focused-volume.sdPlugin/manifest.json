@@ -1,0 +1,51 @@
+{
+	"Name": "Focused Volume",
+	"Version": "0.1.0.0",
+	"Author": "MrxDev",
+	"Actions": [
+		{
+			"Name": "Volume",
+			"UUID": "com.mrxdev.focused-volume.volume",
+			"Icon": "imgs/actions/counter/icon",
+			"Tooltip": "Adjust the focused app volume",
+			"Controllers": [
+				"Encoder"
+			],
+			"Encoder": {
+				"layout": "$A1",
+				"TriggerDescription": {
+					"Rotate": "Adjust Volume"
+				}
+			},
+			"States": [
+				{
+					"Image": "imgs/actions/counter/key"
+				}
+			]
+		}
+	],
+	"Category": "Focused Volume",
+	"CategoryIcon": "imgs/plugin/category-icon",
+	"CodePath": "bin/plugin.js",
+	"Description": "Control the Focused App with dial",
+	"Icon": "imgs/plugin/marketplace",
+	"SDKVersion": 2,
+	"Software": {
+		"MinimumVersion": "6.5"
+	},
+	"OS": [
+		{
+			"Platform": "mac",
+			"MinimumVersion": "12"
+		},
+		{
+			"Platform": "windows",
+			"MinimumVersion": "10"
+		}
+	],
+	"Nodejs": {
+		"Version": "20",
+		"Debug": "enabled"
+	},
+	"UUID": "com.mrxdev.focused-volume"
+}
